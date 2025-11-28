@@ -1,0 +1,796 @@
+customer_name,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,Segment
+Aaron Bergman,11,37,13814.0,4,4,5,445,Loyal Customers
+Aaron Hawkins,195,34,9171.0,1,3,3,133,Others
+Aaron Smayling,8,31,9675.0,4,2,3,423,Others
+Adam Bellavance,7,41,7469.0,4,5,1,451,Loyal Customers
+Adam Hart,131,42,14637.0,1,5,5,155,Frequent but Lost
+Adam Shillingsburg,62,36,9113.0,3,4,2,342,Potential Loyalist
+Adrian Barton,190,40,11358.0,1,5,4,154,Frequent but Lost
+Adrian Hane,62,26,9173.0,3,1,3,313,Others
+Adrian Shami,69,24,7193.0,2,1,1,211,At Risk
+Aimee Bixby,4,28,5838.0,5,1,1,511,Others
+Alan Barnes,126,35,9252.0,2,4,3,243,Frequent but Lost
+Alan Dominguez,8,30,9010.0,4,2,2,422,Others
+Alan Haines,2,34,10554.0,5,3,4,534,Potential Loyalist
+Alan Hwang,4,38,13381.0,5,5,5,555,Loyal Customers
+Alan Schoenberger,1,35,10308.0,5,4,3,543,Loyal Customers
+Alan Shonely,62,36,9225.0,3,4,3,343,Potential Loyalist
+Alejandro Ballentine,40,39,10476.0,3,5,4,354,Potential Loyalist
+Alejandro Grove,65,33,9101.0,3,3,2,332,Potential Loyalist
+Alejandro Savely,1,43,11085.0,5,5,4,554,Loyal Customers
+Aleksandra Gannaway,127,30,11152.0,1,2,4,124,At Risk
+Alex Avila,165,26,9350.0,1,1,3,113,At Risk
+Alex Grayson,6,36,10459.0,4,4,4,444,Loyal Customers
+Alex Russell,5,35,11892.0,5,4,4,544,Loyal Customers
+Alice McCarthy,7,39,10769.0,4,5,4,454,Loyal Customers
+Allen Armold,1,31,5415.0,5,2,1,521,Others
+Allen Goldenen,65,23,7395.0,3,1,1,311,Others
+Allen Rosenblatt,34,28,8041.0,4,1,2,412,Others
+Alyssa Crouse,62,33,6380.0,3,3,1,331,Potential Loyalist
+Alyssa Tate,41,36,5777.0,3,4,1,341,Potential Loyalist
+Amy Cox,98,26,5895.0,2,1,1,211,At Risk
+Amy Hunt,158,24,4959.0,1,1,1,111,At Risk
+Andrew Allen,99,25,5684.0,2,1,1,211,At Risk
+Andrew Gjertsen,4,40,10818.0,5,5,4,554,Loyal Customers
+Andrew Roberts,9,39,9975.0,4,5,3,453,Loyal Customers
+Andy Gerbode,72,27,6271.0,2,1,1,211,At Risk
+Andy Reiter,195,23,3101.0,1,1,1,111,At Risk
+Andy Yotov,247,27,6650.0,1,1,1,111,At Risk
+Anemone Ratner,10,27,8401.0,4,1,2,412,Others
+Angele Hood,62,31,7151.0,3,2,1,321,Others
+Ann Blume,32,27,9005.0,4,1,2,412,Others
+Ann Chong,127,36,12728.0,1,4,5,145,Frequent but Lost
+Ann Steele,342,30,5378.0,1,2,1,121,At Risk
+Anna Andreadi,8,47,13078.0,4,5,5,455,Loyal Customers
+Anna Chung,1,25,7695.0,5,1,2,512,Others
+Anna Gayman,36,31,11788.0,3,2,4,324,Others
+Anna Häberlin,72,36,12185.0,2,4,5,245,Frequent but Lost
+Anne McFarland,11,36,11732.0,4,4,4,444,Loyal Customers
+Anne Pryor,156,26,9139.0,1,1,3,113,At Risk
+Annie Thurman,128,34,7525.0,1,3,1,131,Others
+Annie Zypern,34,28,8407.0,4,1,2,412,Others
+Anthony Garverick,37,35,8554.0,3,4,2,342,Potential Loyalist
+Anthony Jacobs,282,37,9972.0,1,4,3,143,Frequent but Lost
+Anthony Johnson,103,32,10031.0,2,3,3,233,Others
+Anthony O'Donnell,127,32,10810.0,1,3,4,134,Others
+Anthony Rawles,65,45,9777.0,3,5,3,353,Potential Loyalist
+Anthony Witt,5,32,9539.0,5,3,3,533,Potential Loyalist
+Arianne Irving,1,26,6371.0,5,1,1,511,Others
+Art Ferguson,4,45,14159.0,5,5,5,555,Loyal Customers
+Art Foster,37,37,11594.0,3,4,4,344,Potential Loyalist
+Arthur Gainer,123,33,11037.0,2,3,4,234,Others
+Arthur Prichep,34,37,14363.0,4,4,5,445,Loyal Customers
+Arthur Wiediger,126,28,4040.0,2,1,1,211,At Risk
+Ashley Jarboe,156,36,8663.0,1,4,2,142,Frequent but Lost
+Astrea Jones,10,27,10714.0,4,1,4,414,Others
+Barbara Fisher,92,30,6942.0,2,2,1,221,At Risk
+Barry Blumstein,32,37,8718.0,4,4,2,442,Loyal Customers
+Barry Franz,32,27,13437.0,4,1,5,415,Others
+Barry Französisch,65,31,8147.0,3,2,2,322,Others
+Barry Gonzalez,187,34,11019.0,1,3,4,134,Others
+Barry Pond,92,30,10389.0,2,2,4,224,At Risk
+Barry Weirich,32,23,10017.0,4,1,3,413,Others
+Bart Folk,184,27,9707.0,1,1,3,113,At Risk
+Bart Pistole,124,38,10087.0,2,5,3,253,Frequent but Lost
+Bart Watters,41,45,15292.0,3,5,5,355,Potential Loyalist
+Becky Castell,7,34,13269.0,4,3,5,435,Potential Loyalist
+Becky Martin,35,35,12485.0,3,4,5,345,Potential Loyalist
+Becky Pak,2,30,8264.0,5,2,2,522,Others
+Ben Ferrer,1,37,16661.0,5,4,5,545,Loyal Customers
+Ben Peterman,31,38,9102.0,4,5,2,452,Loyal Customers
+Ben Wallace,37,33,14965.0,3,3,5,335,Potential Loyalist
+Benjamin Farhat,95,32,8882.0,2,3,2,232,Others
+Benjamin Patterson,94,31,10728.0,2,2,4,224,At Risk
+Benjamin Venier,98,25,9011.0,2,1,2,212,At Risk
+Berenike Kampe,103,33,8550.0,2,3,2,232,Others
+Beth Fritzler,6,30,9530.0,4,2,3,423,Others
+Beth Paige,62,33,7386.0,3,3,1,331,Potential Loyalist
+Beth Thompson,5,34,9111.0,5,3,2,532,Potential Loyalist
+Bill Donatelli,2,38,8709.0,5,5,2,552,Loyal Customers
+Bill Eplett,190,42,14120.0,1,5,5,155,Frequent but Lost
+Bill Overfelt,34,26,5359.0,4,1,1,411,Others
+Bill Shonely,8,31,12008.0,4,2,4,424,Others
+Bill Stewart,126,28,12568.0,2,1,5,215,At Risk
+Bill Tyler,10,28,4896.0,4,1,1,411,Others
+Bobby Elias,62,37,10746.0,3,4,4,344,Potential Loyalist
+Bobby Odegard,67,29,7652.0,2,2,2,222,At Risk
+Bobby Trafton,38,31,6427.0,3,3,1,331,Potential Loyalist
+Brad Eason,158,29,12314.0,1,2,5,125,At Risk
+Brad Norvell,63,36,13688.0,3,4,5,345,Potential Loyalist
+Brad Thomas,96,38,8630.0,2,5,2,252,Frequent but Lost
+Bradley Drucker,1,30,7902.0,5,2,2,522,Others
+Bradley Nguyen,31,31,8971.0,4,3,2,432,Potential Loyalist
+Bradley Talbott,224,32,8614.0,1,3,2,132,Others
+Brenda Bowman,2,31,6738.0,5,3,1,531,Potential Loyalist
+Brendan Dodson,126,24,6164.0,2,1,1,211,At Risk
+Brendan Murry,34,34,6514.0,4,3,1,431,Potential Loyalist
+Brendan Sweed,64,28,8457.0,3,1,2,312,Others
+Brian Dahlen,100,24,6907.0,2,1,1,211,At Risk
+Brian DeCherney,2,36,9659.0,5,4,3,543,Loyal Customers
+Brian Derr,31,34,10173.0,4,3,3,433,Potential Loyalist
+Brian Moss,7,32,13098.0,4,3,5,435,Potential Loyalist
+Brian Stugart,37,31,10107.0,3,3,3,333,Potential Loyalist
+Brian Thompson,31,26,10650.0,4,1,4,414,Others
+Brooke Gillingham,134,24,6650.0,1,1,1,111,At Risk
+Brosina Hoffman,63,41,13821.0,3,5,5,355,Potential Loyalist
+Bruce Degenhardt,8,43,14082.0,4,5,5,455,Loyal Customers
+Bruce Geld,103,28,7612.0,2,1,1,211,At Risk
+Bruce Stewart,39,34,14170.0,3,3,5,335,Potential Loyalist
+Bryan Davis,37,31,8387.0,3,3,2,332,Potential Loyalist
+Bryan Mills,2,45,13819.0,5,5,5,555,Loyal Customers
+Bryan Spruell,36,30,9980.0,3,2,3,323,Others
+Candace McMahon,40,28,7203.0,3,1,1,311,Others
+Cari MacIntyre,39,37,13878.0,3,4,5,345,Potential Loyalist
+Cari Sayre,11,34,7639.0,4,4,2,442,Loyal Customers
+Cari Schnelling,32,30,7879.0,4,2,2,422,Others
+Carl Jackson,34,29,8390.0,4,2,2,422,Others
+Carl Ludwig,37,40,6977.0,3,5,1,351,Potential Loyalist
+Carl Weiss,33,29,9095.0,4,2,2,422,Others
+Carlos Daly,125,31,9764.0,2,3,3,233,Others
+Carlos Meador,97,25,6894.0,2,1,1,211,At Risk
+Carlos Soltero,99,36,11730.0,2,4,4,244,Frequent but Lost
+Carol Adams,35,34,7633.0,3,4,2,342,Potential Loyalist
+Carol Darley,155,30,10376.0,1,2,4,124,At Risk
+Carol Triggs,221,29,8828.0,1,2,2,122,At Risk
+Caroline Jumper,11,29,9189.0,4,2,3,423,Others
+Cassandra Brandow,4,30,10056.0,5,2,3,523,Others
+Catherine Glotzbach,2,24,4116.0,5,1,1,511,Others
+Cathy Armstrong,461,25,10200.0,1,1,3,113,At Risk
+Cathy Hwang,5,29,10657.0,5,2,4,524,Others
+Cathy Prescott,35,33,9526.0,3,3,3,333,Potential Loyalist
+Chad Cunningham,63,30,10380.0,3,2,4,324,Others
+Chad McGuire,31,23,8871.0,4,1,2,412,Others
+Chad Sievert,125,26,9704.0,2,1,3,213,At Risk
+Charles Crestani,11,30,9125.0,4,2,2,422,Others
+Charles McCrossin,2,31,8838.0,5,3,2,532,Potential Loyalist
+Charles Sheldon,162,34,10215.0,1,4,3,143,Frequent but Lost
+Charlotte Melton,31,29,9873.0,4,2,3,423,Others
+Chloris Kastensmidt,69,43,10731.0,2,5,4,254,Frequent but Lost
+Chris Cortes,4,44,10366.0,5,5,3,553,Loyal Customers
+Chris McAfee,63,27,5845.0,3,1,1,311,Others
+Chris Selesnick,39,34,14418.0,3,4,5,345,Potential Loyalist
+Christina Anderson,63,38,12580.0,3,5,5,355,Potential Loyalist
+Christina DeMoss,6,31,10360.0,4,3,3,433,Potential Loyalist
+Christina VanderZanden,4,29,6958.0,5,2,1,521,Others
+Christine Abelman,62,26,6178.0,3,1,1,311,Others
+Christine Kargatis,307,35,9082.0,1,4,2,142,Frequent but Lost
+Christine Phan,63,34,15645.0,3,4,5,345,Potential Loyalist
+Christine Sundaresam,128,40,9433.0,1,5,3,153,Frequent but Lost
+Christopher Conant,96,39,9670.0,2,5,3,253,Frequent but Lost
+Christopher Martinez,246,29,9453.0,1,2,3,123,At Risk
+Christopher Schild,5,28,11296.0,5,1,4,514,Others
+Christy Brittain,215,27,9954.0,1,1,3,113,At Risk
+Chuck Clark,155,31,12641.0,1,3,5,135,Others
+Chuck Magee,125,29,8097.0,2,2,2,222,At Risk
+Chuck Sachs,4,31,13829.0,5,3,5,535,Potential Loyalist
+Cindy Chapman,4,37,11694.0,5,4,4,544,Loyal Customers
+Cindy Schnelling,72,33,8644.0,2,3,2,232,Others
+Cindy Stewart,32,23,7217.0,4,1,1,411,Others
+Claire Gute,32,25,11092.0,4,1,4,414,Others
+Claudia Bergmann,193,29,10863.0,1,2,4,124,At Risk
+Clay Cheatham,41,30,8317.0,3,2,2,322,Others
+Clay Ludtke,62,36,11884.0,3,4,4,344,Potential Loyalist
+Clay Rozendal,92,25,3397.0,2,1,1,211,At Risk
+Clytie Kelty,36,36,13344.0,3,4,5,345,Potential Loyalist
+Corey Catlett,247,32,9301.0,1,3,3,133,Others
+Corey Roper,7,37,11336.0,4,4,4,444,Loyal Customers
+Corey-Lock,1,30,13049.0,5,2,5,525,Others
+Corinna Mitchell,32,30,6232.0,4,2,1,421,Others
+Craig Carreira,127,34,9107.0,1,4,2,142,Frequent but Lost
+Craig Carroll,5,25,10409.0,5,1,4,514,Others
+Craig Leslie,5,35,10081.0,5,4,3,543,Loyal Customers
+Craig Molinari,8,26,8322.0,4,1,2,412,Others
+Craig Reiter,92,35,11638.0,2,4,4,244,Frequent but Lost
+Craig Yedwab,7,35,11854.0,4,4,4,444,Loyal Customers
+Cyma Kinney,37,38,10596.0,3,5,4,354,Potential Loyalist
+Cynthia Arntzen,103,30,8123.0,2,2,2,222,At Risk
+Cynthia Delaney,35,32,10428.0,3,3,4,334,Potential Loyalist
+Cynthia Voltz,218,27,8918.0,1,1,2,112,At Risk
+Cyra Reiten,68,32,8959.0,2,3,2,232,Others
+Damala Kotsonis,62,43,12685.0,3,5,5,355,Potential Loyalist
+Dan Campbell,193,38,10066.0,1,5,3,153,Frequent but Lost
+Dan Lawera,7,41,9815.0,4,5,3,453,Loyal Customers
+Dan Reichenbach,4,40,16705.0,5,5,5,555,Loyal Customers
+Dana Kaydos,155,28,12776.0,1,1,5,115,At Risk
+Daniel Byrd,4,35,11267.0,5,4,4,544,Loyal Customers
+Daniel Lacy,7,28,5986.0,4,1,1,411,Others
+Daniel Raglin,5,41,10212.0,5,5,3,553,Loyal Customers
+Dario Medina,65,41,14285.0,3,5,5,355,Potential Loyalist
+Darren Budd,246,15,4495.0,1,1,1,111,At Risk
+Darren Koutras,32,36,9820.0,4,4,3,443,Loyal Customers
+Darren Powers,158,41,12940.0,1,5,5,155,Frequent but Lost
+Darrin Martin,7,36,13179.0,4,4,5,445,Loyal Customers
+Darrin Sayre,164,32,9704.0,1,3,3,133,Others
+Darrin Van Huff,1,37,12261.0,5,4,5,545,Loyal Customers
+Dave Brooks,186,34,10008.0,1,4,3,143,Frequent but Lost
+Dave Hallsten,34,35,13007.0,4,4,5,445,Loyal Customers
+Dave Kipp,1,39,10483.0,5,5,4,554,Loyal Customers
+Dave Poirier,128,31,10095.0,1,3,3,133,Others
+David Bremer,125,20,4726.0,2,1,1,211,At Risk
+David Flashing,397,22,8507.0,1,1,2,112,At Risk
+David Kendrick,100,36,8426.0,2,4,2,242,Frequent but Lost
+David Philippe,165,31,13077.0,1,3,5,135,Others
+David Smith,41,33,9335.0,3,3,3,333,Potential Loyalist
+David Wiener,2,30,8743.0,5,2,2,522,Others
+Dean Braden,62,34,11100.0,3,4,4,344,Potential Loyalist
+Dean Katz,4,37,9356.0,5,4,3,543,Loyal Customers
+Dean percer,125,35,11438.0,2,4,4,244,Frequent but Lost
+Deanra Eno,1,30,8478.0,5,2,2,522,Others
+Deborah Brumfield,124,27,9378.0,2,1,3,213,At Risk
+Debra Catini,8,27,10165.0,4,1,3,413,Others
+Deirdre Greer,32,34,11115.0,4,4,4,444,Loyal Customers
+Delfina Latchford,2,33,10868.0,5,3,4,534,Potential Loyalist
+Denise Leinenbach,34,37,11587.0,4,4,4,444,Loyal Customers
+Denise Monton,92,33,9014.0,2,3,2,232,Others
+Dennis Bolton,39,30,8476.0,3,2,2,322,Others
+Dennis Kane,1,36,12194.0,5,4,5,545,Loyal Customers
+Dennis Pardue,165,33,7125.0,1,3,1,131,Others
+Denny Blanton,276,28,8565.0,1,1,2,112,At Risk
+Denny Joy,32,32,7433.0,4,3,1,431,Potential Loyalist
+Denny Ordway,127,42,8332.0,1,5,2,152,Frequent but Lost
+Dianna Arnett,434,29,9873.0,1,2,3,123,At Risk
+Dianna Vittorini,7,25,9441.0,4,1,3,413,Others
+Dianna Wilson,67,35,13900.0,2,4,5,245,Frequent but Lost
+Dionis Lloyd,92,32,10285.0,2,3,3,233,Others
+Don Jones,11,38,11795.0,4,5,4,454,Loyal Customers
+Don Miller,41,25,8960.0,3,1,2,312,Others
+Don Weiss,155,24,10349.0,1,1,3,113,At Risk
+Dorothy Badders,95,25,10384.0,2,1,4,214,At Risk
+Dorothy Dickinson,4,32,9968.0,5,3,3,533,Potential Loyalist
+Dorothy Wardle,64,41,11334.0,3,5,4,354,Potential Loyalist
+Dorris liebe,34,30,8905.0,4,2,2,422,Others
+Doug Bickford,127,32,8249.0,1,3,2,132,Others
+Doug Jacobs,69,33,9116.0,2,3,2,232,Others
+Doug O'Connell,131,30,11664.0,1,2,4,124,At Risk
+Duane Benoit,130,23,6181.0,1,1,1,111,At Risk
+Duane Huffman,31,29,6637.0,4,2,1,421,Others
+Duane Noonan,1,29,12945.0,5,2,5,525,Others
+Ed Braxton,36,33,11743.0,3,3,4,334,Potential Loyalist
+Ed Jacobs,2,30,7599.0,5,2,1,521,Others
+Ed Ludwig,124,34,11574.0,2,4,4,244,Frequent but Lost
+Edward Becker,32,26,6201.0,4,1,1,411,Others
+Edward Hooks,36,38,12696.0,3,5,5,355,Potential Loyalist
+Edward Nazzal,96,28,5722.0,2,2,1,221,At Risk
+Eileen Kiefer,95,23,4641.0,2,1,1,211,At Risk
+Eleni McCrary,277,29,6162.0,1,2,1,121,At Risk
+Elizabeth Moffitt,69,32,10397.0,2,3,4,234,Others
+Ellis Ballard,306,31,10373.0,1,3,4,134,Others
+Elpida Rittenbach,65,26,10614.0,3,1,4,314,Others
+Emily Burns,40,24,4405.0,3,1,1,311,Others
+Emily Ducich,216,39,8350.0,1,5,2,152,Frequent but Lost
+Emily Grady,5,32,11297.0,5,3,4,534,Potential Loyalist
+Emily Phan,2,36,12544.0,5,4,5,545,Loyal Customers
+Eric Barreto,1,27,6356.0,5,1,1,511,Others
+Eric Hoffmann,10,36,9161.0,4,4,3,443,Loyal Customers
+Eric Murdock,36,45,19489.0,3,5,5,355,Potential Loyalist
+Erica Bern,1,41,10188.0,5,5,3,553,Loyal Customers
+Erica Hackney,438,32,9481.0,1,3,3,133,Others
+Erica Hernandez,155,35,9431.0,1,4,3,143,Frequent but Lost
+Erica Smith,5,39,9886.0,5,5,3,553,Loyal Customers
+Erin Ashbrook,285,34,9331.0,1,4,3,143,Frequent but Lost
+Erin Creighton,34,26,4938.0,4,1,1,411,Others
+Erin Mull,93,26,8133.0,2,1,2,212,At Risk
+Erin Smith,127,33,11456.0,1,3,4,134,Others
+Eudokia Martin,95,26,12169.0,2,1,5,215,At Risk
+Eugene Barchas,31,34,9172.0,4,4,3,443,Loyal Customers
+Eugene Hildebrand,92,44,13510.0,2,5,5,255,Frequent but Lost
+Eugene Moren,67,36,15663.0,2,4,5,245,Frequent but Lost
+Eva Jacobs,92,28,10108.0,2,2,3,223,At Risk
+Evan Bailliet,1,29,8006.0,5,2,2,522,Others
+Evan Henry,37,37,10283.0,3,4,3,343,Potential Loyalist
+Evan Minnotte,71,27,11421.0,2,1,4,214,At Risk
+Filia McAdams,249,37,9201.0,1,4,3,143,Frequent but Lost
+Frank Atkinson,92,35,11174.0,2,4,4,244,Frequent but Lost
+Frank Carlisle,95,29,7390.0,2,2,1,221,At Risk
+Frank Gastineau,4,27,7316.0,5,1,1,511,Others
+Frank Hawley,32,28,9979.0,4,2,3,423,Others
+Frank Merwin,3,38,8901.0,5,5,2,552,Loyal Customers
+Frank Olsen,2,47,13157.0,5,5,5,555,Loyal Customers
+Frank Preis,64,34,6795.0,3,4,1,341,Potential Loyalist
+Fred Chung,4,27,5129.0,5,1,1,511,Others
+Fred Harton,92,23,7273.0,2,1,1,211,At Risk
+Fred Hopkins,68,39,11989.0,2,5,4,254,Frequent but Lost
+Fred McMath,65,27,5914.0,3,1,1,311,Others
+Fred Wasserman,7,34,13400.0,4,4,5,445,Loyal Customers
+Gary Hansen,31,45,10141.0,4,5,3,453,Loyal Customers
+Gary Hwang,1,41,15174.0,5,5,5,555,Loyal Customers
+Gary McGarr,1,34,8154.0,5,4,2,542,Loyal Customers
+Gary Mitchum,35,21,8941.0,3,1,2,312,Others
+Gary Zandusky,8,43,14703.0,4,5,5,455,Loyal Customers
+Gene Hale,8,25,7842.0,4,1,2,412,Others
+Gene McClure,8,28,5892.0,4,2,1,421,Others
+George Ashbrook,92,31,9991.0,2,3,3,233,Others
+George Bell,10,30,4978.0,4,2,1,421,Others
+George Zrebassa,8,30,8791.0,4,2,2,422,Others
+Georgia Rosenberg,2,30,9025.0,5,2,2,522,Others
+Giulietta Baptist,39,30,10880.0,3,2,4,324,Others
+Giulietta Dortch,251,33,11668.0,1,3,4,134,Others
+Giulietta Weimer,276,33,9861.0,1,3,3,133,Others
+Grace Kelly,65,28,8841.0,3,2,2,322,Others
+Grant Thornton,41,27,7425.0,3,1,1,311,Others
+Greg Guthrie,10,33,10703.0,4,3,4,434,Potential Loyalist
+Greg Hansen,369,38,12701.0,1,5,5,155,Frequent but Lost
+Greg Matthias,251,37,10185.0,1,4,3,143,Frequent but Lost
+Greg Maxwell,4,26,5032.0,5,1,1,511,Others
+Greg Tran,185,34,11550.0,1,4,4,144,Frequent but Lost
+Guy Armstrong,2,28,7679.0,5,2,2,522,Others
+Guy Phonely,10,33,7189.0,4,3,1,431,Potential Loyalist
+Guy Thornton,31,31,7944.0,4,3,2,432,Potential Loyalist
+Hallie Redmond,131,26,7961.0,1,1,2,112,At Risk
+Harold Dahlen,10,36,10950.0,4,4,4,444,Loyal Customers
+Harold Engle,97,35,9393.0,2,4,3,243,Frequent but Lost
+Harold Pawlan,11,29,5971.0,4,2,1,421,Others
+Harold Ryan,63,24,7634.0,3,1,2,312,Others
+Harry Greene,5,39,13321.0,5,5,5,555,Loyal Customers
+Harry Marie,4,41,13890.0,5,5,5,555,Loyal Customers
+Heather Jas,5,38,8907.0,5,5,2,552,Loyal Customers
+Heather Kirkland,41,33,13141.0,3,3,5,335,Potential Loyalist
+Helen Abelman,34,28,14505.0,4,2,5,425,Others
+Helen Andreada,4,31,7069.0,5,3,1,531,Potential Loyalist
+Helen Wasserman,33,35,11534.0,4,4,4,444,Loyal Customers
+Henia Zydlo,32,28,8556.0,4,2,2,422,Others
+Henry Goldwyn,103,39,8960.0,2,5,2,252,Frequent but Lost
+Henry MacAllister,9,34,10575.0,4,4,4,444,Loyal Customers
+Herbert Flentye,62,36,11813.0,3,4,4,344,Potential Loyalist
+Hilary Holden,155,27,12634.0,1,1,5,115,At Risk
+Hunter Glantz,97,36,10186.0,2,4,3,243,Frequent but Lost
+Hunter Lopez,5,24,6028.0,5,1,1,511,Others
+Ionia McGrath,1,22,5019.0,5,1,1,511,Others
+Irene Maddox,8,34,13490.0,4,4,5,445,Loyal Customers
+Ivan Gibson,5,37,11833.0,5,4,4,544,Loyal Customers
+Ivan Liston,35,32,7088.0,3,3,1,331,Potential Loyalist
+Jack Garza,338,28,10191.0,1,2,3,123,At Risk
+Jack Lebron,9,40,11431.0,4,5,4,454,Loyal Customers
+Jack O'Briant,158,29,9355.0,1,2,3,123,At Risk
+James Galang,95,40,11130.0,2,5,4,254,Frequent but Lost
+James Lanier,39,32,5509.0,3,3,1,331,Potential Loyalist
+Jamie Frazer,37,36,11315.0,3,4,4,344,Potential Loyalist
+Jamie Kunitz,399,29,7858.0,1,2,2,122,At Risk
+Jane Waco,68,40,14659.0,2,5,5,255,Frequent but Lost
+Janet Lee,191,28,12919.0,1,2,5,125,At Risk
+Janet Martin,315,29,11424.0,1,2,4,124,At Risk
+Janet Molinari,3,33,12324.0,5,3,5,535,Potential Loyalist
+Jas O'Carroll,1,25,7780.0,5,1,2,512,Others
+Jason Fortune-,216,32,12209.0,1,3,5,135,Others
+Jason Gross,1,29,9288.0,5,2,3,523,Others
+Jason Klamczynski,42,31,8011.0,3,3,2,332,Potential Loyalist
+Jasper Cacioppo,35,35,10913.0,3,4,4,344,Potential Loyalist
+Jay Fein,225,31,8673.0,1,3,2,132,Others
+Jay Kimmel,62,33,13401.0,3,3,5,335,Potential Loyalist
+Jenna Caffey,63,34,10482.0,3,4,4,344,Potential Loyalist
+Jennifer Braxton,8,41,9059.0,4,5,2,452,Loyal Customers
+Jennifer Ferguson,4,34,7306.0,5,4,1,541,Loyal Customers
+Jennifer Halladay,64,40,9663.0,3,5,3,353,Potential Loyalist
+Jennifer Jackson,1,25,6561.0,5,1,1,511,Others
+Jennifer Patt,3,36,11190.0,5,4,4,544,Loyal Customers
+Jeremy Ellison,156,30,5074.0,1,2,1,121,At Risk
+Jeremy Farry,4,37,8060.0,5,4,2,542,Loyal Customers
+Jeremy Lonsdale,2,25,6074.0,5,1,1,511,Others
+Jeremy Pistek,65,30,15312.0,3,2,5,325,Others
+Jessica Myrick,40,25,7789.0,3,1,2,312,Others
+Jesus Ocampo,34,28,6690.0,4,2,1,421,Others
+Jill Fjeld,65,35,14042.0,3,4,5,345,Potential Loyalist
+Jill Matthias,2,29,8666.0,5,2,2,522,Others
+Jill Stevenson,5,24,6090.0,5,1,1,511,Others
+Jim Epp,37,32,8791.0,3,3,2,332,Potential Loyalist
+Jim Karlsson,307,35,13083.0,1,4,5,145,Frequent but Lost
+Jim Kriz,36,30,6051.0,3,2,1,321,Others
+Jim Mitchum,190,42,13751.0,1,5,5,155,Frequent but Lost
+Jim Radford,8,26,8504.0,4,1,2,412,Others
+Jim Sink,35,31,11308.0,3,3,4,334,Potential Loyalist
+Jocasta Rupert,367,24,7150.0,1,1,1,111,At Risk
+Joe Elijah,2,43,11111.0,5,5,4,554,Loyal Customers
+Joe Kamberova,42,40,14303.0,3,5,5,355,Potential Loyalist
+Joel Eaton,42,42,12824.0,3,5,5,355,Potential Loyalist
+Joel Jenkins,2,34,11931.0,5,4,4,544,Loyal Customers
+John Castell,37,30,8642.0,3,2,2,322,Others
+John Dryer,163,29,8025.0,1,2,2,122,At Risk
+John Grady,7,40,19483.0,4,5,5,455,Loyal Customers
+John Huston,4,38,12115.0,5,5,5,555,Loyal Customers
+John Lee,34,37,10364.0,4,4,3,443,Loyal Customers
+John Lucas,218,26,9383.0,1,1,3,113,At Risk
+John Murray,309,35,12537.0,1,4,5,145,Frequent but Lost
+John Stevenson,127,26,8118.0,1,1,2,112,At Risk
+Jonathan Doherty,33,38,12955.0,4,5,5,455,Loyal Customers
+Jonathan Howell,37,40,10772.0,3,5,4,354,Potential Loyalist
+Joni Blumstein,71,27,8718.0,2,1,2,212,At Risk
+Joni Sundaresam,123,28,6809.0,2,2,1,221,At Risk
+Joni Wasserman,5,32,7947.0,5,3,2,532,Potential Loyalist
+Joseph Airdo,98,32,8738.0,2,3,2,232,Others
+Joseph Holt,93,45,13095.0,2,5,5,255,Frequent but Lost
+Joy Bell-,65,39,15276.0,3,5,5,355,Potential Loyalist
+Joy Daniels,6,32,7019.0,4,3,1,431,Potential Loyalist
+Joy Smith,62,36,10253.0,3,4,3,343,Potential Loyalist
+Julia Barnett,2,34,8625.0,5,4,2,542,Loyal Customers
+Julia Dunbar,37,28,8596.0,3,2,2,322,Others
+Julia West,100,29,10169.0,2,2,3,223,At Risk
+Juliana Krohn,2,38,12644.0,5,5,5,555,Loyal Customers
+Julie Creighton,6,34,10749.0,4,4,4,444,Loyal Customers
+Julie Kriz,4,32,11077.0,5,3,4,534,Potential Loyalist
+Julie Prescott,186,42,11307.0,1,5,4,154,Frequent but Lost
+Justin Deggeller,7,34,13402.0,4,4,5,445,Loyal Customers
+Justin Ellison,9,28,7487.0,4,2,1,421,Others
+Justin Hirsh,32,40,14804.0,4,5,5,455,Loyal Customers
+Justin MacKendrick,7,33,7963.0,4,3,2,432,Potential Loyalist
+Justin Ritter,158,27,9916.0,1,1,3,113,At Risk
+Kalyca Meade,62,21,6600.0,3,1,1,311,Others
+Karen Bern,6,34,7616.0,4,4,1,441,Loyal Customers
+Karen Carlisle,4,35,9096.0,5,4,2,542,Loyal Customers
+Karen Daniels,64,30,12542.0,3,2,5,325,Others
+Karen Ferguson,4,30,9462.0,5,2,3,523,Others
+Karen Seio,40,25,4004.0,3,1,1,311,Others
+Karl Braun,71,40,12907.0,2,5,5,255,Frequent but Lost
+Katharine Harms,1,39,14912.0,5,5,5,555,Loyal Customers
+Katherine Ducich,221,21,9210.0,1,1,3,113,At Risk
+Katherine Hughes,32,35,9965.0,4,4,3,443,Loyal Customers
+Katherine Murray,4,33,12760.0,5,3,5,535,Potential Loyalist
+Katherine Nockton,1,32,7114.0,5,3,1,531,Potential Loyalist
+Katrina Bavinger,1,31,9220.0,5,3,3,533,Potential Loyalist
+Katrina Edelman,187,35,9114.0,1,4,2,142,Frequent but Lost
+Katrina Willman,7,27,8454.0,4,1,2,412,Others
+Kean Nguyen,93,34,12771.0,2,4,5,245,Frequent but Lost
+Kean Takahito,399,39,12364.0,1,5,5,155,Frequent but Lost
+Kean Thornton,125,27,6562.0,2,1,1,211,At Risk
+Keith Dawkins,65,40,13066.0,3,5,5,355,Potential Loyalist
+Keith Herrera,92,33,8849.0,2,3,2,232,Others
+Kelly Andreada,216,42,12726.0,1,5,5,155,Frequent but Lost
+Kelly Collister,37,32,9058.0,3,3,2,332,Potential Loyalist
+Kelly Lampkin,8,33,10691.0,4,3,4,434,Potential Loyalist
+Kelly Williams,34,40,7637.0,4,5,2,452,Loyal Customers
+Ken Black,72,29,7669.0,2,2,2,222,At Risk
+Ken Brennan,62,36,8191.0,3,4,2,342,Potential Loyalist
+Ken Dana,193,27,7935.0,1,1,2,112,At Risk
+Ken Heidel,4,32,6589.0,5,3,1,531,Potential Loyalist
+Ken Lonsdale,70,33,12909.0,2,3,5,235,Others
+Khloe Miller,11,32,7465.0,4,3,1,431,Potential Loyalist
+Kimberly Carter,1,26,9505.0,5,1,3,513,Others
+Kristen Hastings,69,46,13943.0,2,5,5,255,Frequent but Lost
+Kristina Nunn,7,24,6208.0,4,1,1,411,Others
+Kunst Miller,126,26,12047.0,2,1,5,215,At Risk
+Larry Blacks,69,36,11094.0,2,4,4,244,Frequent but Lost
+Larry Hughes,245,27,4829.0,1,1,1,111,At Risk
+Larry Tron,94,34,11362.0,2,4,4,244,Frequent but Lost
+Laura Armstrong,40,46,14831.0,3,5,5,355,Potential Loyalist
+Laurel Beltran,69,39,13552.0,2,5,5,255,Frequent but Lost
+Laurel Elliston,10,30,11477.0,4,2,4,424,Others
+Laurel Workman,34,31,7387.0,4,3,1,431,Potential Loyalist
+Lauren Leatherbury,155,35,12140.0,1,4,5,145,Frequent but Lost
+Lela Donovan,3,38,11458.0,5,5,4,554,Loyal Customers
+Lena Cacioppo,123,29,8060.0,2,2,2,222,At Risk
+Lena Creighton,11,38,13123.0,4,5,5,455,Loyal Customers
+Lena Hernandez,62,32,9837.0,3,3,3,333,Potential Loyalist
+Lena Radford,215,29,9149.0,1,2,3,123,At Risk
+Linda Cazamias,2,35,10326.0,5,4,3,543,Loyal Customers
+Linda Southworth,64,32,11561.0,3,3,4,334,Potential Loyalist
+Lindsay Castell,279,30,7835.0,1,2,2,122,At Risk
+Lindsay Shagiari,31,27,8317.0,4,1,2,412,Others
+Lindsay Williams,71,34,7259.0,2,4,1,241,Frequent but Lost
+Lisa DeCherney,2,33,10428.0,5,3,4,534,Potential Loyalist
+Lisa Hazard,191,21,6474.0,1,1,1,111,At Risk
+Lisa Ryan,5,35,13397.0,5,4,5,545,Loyal Customers
+Liz Carlisle,65,30,7621.0,3,2,1,321,Others
+Liz MacKendrick,125,22,7599.0,2,1,1,211,At Risk
+Liz Pelletier,8,31,7214.0,4,3,1,431,Potential Loyalist
+Liz Preis,1,30,13151.0,5,2,5,525,Others
+Liz Thompson,72,32,12674.0,2,3,5,235,Others
+Liz Willingham,7,25,8045.0,4,1,2,412,Others
+Logan Currie,9,36,14009.0,4,4,5,445,Loyal Customers
+Logan Haushalter,285,37,10072.0,1,4,3,143,Frequent but Lost
+Lori Olson,5,35,10859.0,5,4,4,544,Loyal Customers
+Luke Foster,2,27,8308.0,5,1,2,512,Others
+Luke Schmidt,99,28,11385.0,2,2,4,224,At Risk
+Luke Weiss,9,29,7025.0,4,2,1,421,Others
+Lycoris Saunders,248,34,11739.0,1,4,4,144,Frequent but Lost
+Lynn Smith,32,30,9435.0,4,2,3,423,Others
+Magdelene Morse,4,31,9401.0,5,3,3,533,Potential Loyalist
+Marc Crier,35,39,11961.0,3,5,4,354,Potential Loyalist
+Marc Harrigan,10,28,13953.0,4,2,5,425,Others
+Maria Bertelson,64,35,7563.0,3,4,1,341,Potential Loyalist
+Maria Etezadi,31,40,18237.0,4,5,5,455,Loyal Customers
+Maria Zettner,8,31,9759.0,4,3,3,433,Potential Loyalist
+Maribeth Dona,7,36,11249.0,4,4,4,444,Loyal Customers
+Maribeth Schnelling,34,39,11385.0,4,5,4,454,Loyal Customers
+Maribeth Yedwab,11,32,9952.0,4,3,3,433,Potential Loyalist
+Marina Lichtenstein,72,32,7518.0,2,3,1,231,Others
+Maris LaWare,2,33,11649.0,5,3,4,534,Potential Loyalist
+Mark Cousins,70,35,9812.0,2,4,3,243,Frequent but Lost
+Mark Haberlin,72,33,7485.0,2,3,1,231,Others
+Mark Hamilton,155,37,12103.0,1,4,5,145,Frequent but Lost
+Mark Packer,162,30,8777.0,1,2,2,122,At Risk
+Mark Van Huff,1,32,10394.0,5,3,4,534,Potential Loyalist
+Mary O'Rourke,98,29,8754.0,2,2,2,222,At Risk
+Mary Zewe,123,34,12346.0,2,4,5,245,Frequent but Lost
+MaryBeth Skach,37,33,9755.0,3,3,3,333,Potential Loyalist
+Mathew Reese,40,29,16125.0,3,2,5,325,Others
+Matt Abelman,550,28,12447.0,1,2,5,125,At Risk
+Matt Collins,127,41,13453.0,1,5,5,155,Frequent but Lost
+Matt Collister,7,28,6891.0,4,2,1,421,Others
+Matt Connell,2,28,10904.0,5,2,4,524,Others
+Matt Hagelstein,65,27,10042.0,3,1,3,313,Others
+Matthew Clasen,98,38,10728.0,2,5,4,254,Frequent but Lost
+Matthew Grinstein,1,22,10685.0,5,1,4,514,Others
+Maureen Fritzler,37,32,9334.0,3,3,3,333,Potential Loyalist
+Maureen Gastineau,33,37,10645.0,4,4,4,444,Loyal Customers
+Maureen Gnade,285,32,10243.0,1,3,3,133,Others
+Maurice Satty,304,34,7482.0,1,4,1,141,Frequent but Lost
+Max Engle,41,39,9924.0,3,5,3,353,Potential Loyalist
+Max Jones,10,30,12009.0,4,2,5,425,Others
+Max Ludwig,2,35,11777.0,5,4,4,544,Loyal Customers
+Maxwell Schwartz,2,42,10302.0,5,5,3,553,Loyal Customers
+Maya Herman,159,35,11092.0,1,4,4,144,Frequent but Lost
+Meg O'Connel,68,34,7963.0,2,4,2,242,Frequent but Lost
+Meg Tillman,2,33,10164.0,5,3,3,533,Potential Loyalist
+Melanie Seite,103,34,11887.0,2,4,4,244,Frequent but Lost
+Michael Chen,5,35,10064.0,5,4,3,543,Loyal Customers
+Michael Dominguez,554,33,9165.0,1,3,3,133,Others
+Michael Grace,34,34,7870.0,4,4,2,442,Loyal Customers
+Michael Granlund,132,30,5732.0,1,2,1,121,At Risk
+Michael Kennedy,62,42,10640.0,3,5,4,354,Potential Loyalist
+Michael Moore,94,39,9236.0,2,5,3,253,Frequent but Lost
+Michael Nguyen,41,27,10708.0,3,1,4,314,Others
+Michael Oakman,216,17,2830.0,1,1,1,111,At Risk
+Michael Paige,9,47,12236.0,4,5,5,455,Loyal Customers
+Michael Stewart,7,32,8499.0,4,3,2,432,Potential Loyalist
+Michelle Arnett,73,33,6983.0,2,3,1,231,Others
+Michelle Ellison,188,28,9078.0,1,2,2,122,At Risk
+Michelle Huthwaite,2,28,10331.0,5,2,3,523,Others
+Michelle Lonsdale,158,26,7888.0,1,1,2,112,At Risk
+Michelle Moray,68,33,10124.0,2,3,3,233,Others
+Michelle Tran,37,31,9319.0,3,3,3,333,Potential Loyalist
+Mick Brown,65,38,10078.0,3,5,3,353,Potential Loyalist
+Mick Crebagga,8,36,10662.0,4,4,4,444,Loyal Customers
+Mick Hernandez,40,33,9775.0,3,3,3,333,Potential Loyalist
+Mike Caudle,9,28,8335.0,4,2,2,422,Others
+Mike Gockenbach,10,27,6869.0,4,1,1,411,Others
+Mike Kennedy,69,30,9686.0,2,2,3,223,At Risk
+Mike Pelletier,41,42,15022.0,3,5,5,355,Potential Loyalist
+Mike Vittorini,1,38,9876.0,5,5,3,553,Loyal Customers
+Mitch Gastineau,7,36,11032.0,4,4,4,444,Loyal Customers
+Mitch Webber,39,36,11794.0,3,4,4,344,Potential Loyalist
+Mitch Willingham,310,30,11373.0,1,2,4,124,At Risk
+Monica Federle,5,38,14163.0,5,5,5,555,Loyal Customers
+Muhammed Lee,161,35,10794.0,1,4,4,144,Frequent but Lost
+Muhammed MacIntyre,2,35,7812.0,5,4,2,542,Loyal Customers
+Muhammed Yedwab,5,39,16091.0,5,5,5,555,Loyal Customers
+Nancy Lomonaco,127,27,5714.0,1,1,1,111,At Risk
+Naresj Patel,36,33,9133.0,3,3,2,332,Potential Loyalist
+Nat Carroll,68,31,11100.0,2,3,4,234,Others
+Nat Gilpin,4,28,9873.0,5,2,3,523,Others
+Natalie DeCherney,71,29,10384.0,2,2,4,224,At Risk
+Natalie Fritzler,2,43,15013.0,5,5,5,555,Loyal Customers
+Natalie Webber,6,33,10940.0,4,3,4,434,Potential Loyalist
+Nathan Cano,221,24,5752.0,1,1,1,111,At Risk
+Nathan Gelder,187,36,11695.0,1,4,4,144,Frequent but Lost
+Nathan Mautz,34,41,15551.0,4,5,5,455,Loyal Customers
+Neil Ducich,37,32,7258.0,3,3,1,331,Potential Loyalist
+Neil Französisch,100,29,8692.0,2,2,2,222,At Risk
+Neil Knudson,126,28,11034.0,2,2,4,224,At Risk
+Neola Schneider,7,30,11563.0,4,2,4,424,Others
+Neoma Murray,1,28,5893.0,5,2,1,521,Others
+Nick Crebassa,3,29,7502.0,5,2,1,521,Others
+Nick Radford,37,34,12891.0,3,4,5,345,Potential Loyalist
+Nick Zandusky,156,30,9891.0,1,2,3,123,At Risk
+Nicole Brennan,582,17,3465.0,1,1,1,111,At Risk
+Nicole Fjeld,126,27,8154.0,2,1,2,212,At Risk
+Nicole Hansen,4,28,15277.0,5,2,5,525,Others
+Noah Childs,31,31,12419.0,4,3,5,435,Potential Loyalist
+Noel Staavos,9,45,14298.0,4,5,5,455,Loyal Customers
+Nona Balk,1,27,6447.0,5,1,1,511,Others
+Nora Paige,277,25,9792.0,1,1,3,113,At Risk
+Nora Pelletier,37,34,7973.0,3,4,2,342,Potential Loyalist
+Nora Preis,7,33,8139.0,4,3,2,432,Potential Loyalist
+Odella Nelson,63,38,13706.0,3,5,5,355,Potential Loyalist
+Olvera Toch,39,36,11007.0,3,4,4,344,Potential Loyalist
+Pamela Coakley,62,26,9296.0,3,1,3,313,Others
+Pamela Stobb,33,33,10313.0,4,3,3,433,Potential Loyalist
+Parhena Norris,5,38,9654.0,5,5,3,553,Loyal Customers
+Patricia Hirasaki,126,27,6026.0,2,1,1,211,At Risk
+Patrick Bzostek,36,28,7980.0,3,2,2,322,Others
+Patrick Gardner,2,41,9431.0,5,5,3,553,Loyal Customers
+Patrick Jones,32,25,5180.0,4,1,1,411,Others
+Patrick O'Brill,98,45,15218.0,2,5,5,255,Frequent but Lost
+Patrick O'Donnell,40,41,10512.0,3,5,4,354,Potential Loyalist
+Patrick Ryan,159,34,14330.0,1,4,5,145,Frequent but Lost
+Paul Gonzalez,123,34,15922.0,2,4,5,245,Frequent but Lost
+Paul Knutson,95,20,7091.0,2,1,1,211,At Risk
+Paul Lucas,2,23,7348.0,5,1,1,511,Others
+Paul MacIntyre,34,32,5516.0,4,3,1,431,Potential Loyalist
+Paul Prost,98,33,15850.0,2,3,5,235,Others
+Paul Stevenson,67,37,11983.0,2,5,4,254,Frequent but Lost
+Paul Van Hugh,7,34,10379.0,4,4,4,444,Loyal Customers
+Pauline Chand,10,22,4594.0,4,1,1,411,Others
+Pauline Johnson,1,30,7975.0,5,2,2,522,Others
+Pauline Webber,2,38,9344.0,5,5,3,553,Loyal Customers
+Penelope Sewall,31,33,11264.0,4,3,4,434,Potential Loyalist
+Pete Armstrong,32,27,6417.0,4,1,1,411,Others
+Pete Kriz,97,32,9828.0,2,3,3,233,Others
+Pete Takahito,97,30,10351.0,2,2,3,223,At Risk
+Peter Bühler,246,20,6721.0,1,1,1,111,At Risk
+Peter Fuller,94,38,8679.0,2,5,2,252,Frequent but Lost
+Peter McVee,63,28,7985.0,3,2,2,322,Others
+Philip Brown,35,43,10083.0,3,5,3,353,Potential Loyalist
+Philip Fox,11,43,12294.0,4,5,5,455,Loyal Customers
+Philisse Overcash,251,33,10149.0,1,3,3,133,Others
+Phillina Ober,163,29,9654.0,1,2,3,123,At Risk
+Phillip Breyer,97,34,14821.0,2,4,5,245,Frequent but Lost
+Phillip Flathmann,64,37,10198.0,3,5,3,353,Potential Loyalist
+Pierre Wener,279,31,5880.0,1,3,1,131,Others
+Quincy Jones,37,28,6962.0,3,2,1,321,Others
+Rachel Payne,70,32,7014.0,2,3,1,231,Others
+Ralph Arnett,127,38,15848.0,1,5,5,155,Frequent but Lost
+Ralph Kennedy,156,30,9269.0,1,2,3,123,At Risk
+Ralph Ritter,1,25,9305.0,5,1,3,513,Others
+Randy Bradley,5,40,16399.0,5,5,5,555,Loyal Customers
+Randy Ferguson,133,32,10497.0,1,3,4,134,Others
+Raymond Buch,31,29,9927.0,4,2,3,423,Others
+Raymond Messe,62,32,10588.0,3,3,4,334,Potential Loyalist
+Resi Pölking,34,41,13012.0,4,5,5,455,Loyal Customers
+Ricardo Emerson,2,27,9875.0,5,1,3,513,Others
+Ricardo Sperren,7,35,10308.0,4,4,3,443,Loyal Customers
+Richard Bierner,1,34,9034.0,5,4,2,542,Loyal Customers
+Richard Eichhorn,123,30,9811.0,2,2,3,223,At Risk
+Rick Bensley,95,39,14259.0,2,5,5,255,Frequent but Lost
+Rick Duston,68,33,11140.0,2,3,4,234,Others
+Rick Hansen,12,31,7622.0,4,3,1,431,Potential Loyalist
+Rick Huthwaite,31,32,8474.0,4,3,2,432,Potential Loyalist
+Rick Reed,2,34,13359.0,5,4,5,545,Loyal Customers
+Rick Wilson,130,32,12965.0,1,3,5,135,Others
+Ritsa Hightower,1,29,10209.0,5,2,3,523,Others
+Rob Beeghly,31,30,7298.0,4,2,1,421,Others
+Rob Dowd,4,38,11959.0,5,5,4,554,Loyal Customers
+Rob Haberlin,8,29,4989.0,4,2,1,421,Others
+Rob Lucas,70,31,8967.0,2,3,2,232,Others
+Rob Williams,39,28,7579.0,3,2,1,321,Others
+Robert Barroso,132,25,5072.0,1,1,1,111,At Risk
+Robert Dilbeck,41,30,8643.0,3,2,2,322,Others
+Robert Marley,5,27,8347.0,5,1,2,512,Others
+Robert Waldorf,34,33,7419.0,4,3,1,431,Potential Loyalist
+Roger Barcio,155,28,9129.0,1,2,2,122,At Risk
+Roger Demir,62,38,10075.0,3,5,3,353,Potential Loyalist
+Roland Fjeld,92,26,10198.0,2,1,3,213,At Risk
+Roland Murray,5,26,4914.0,5,1,1,511,Others
+Roland Schwarz,95,31,10519.0,2,3,4,234,Others
+Rose O'Brian,72,38,12562.0,2,5,5,255,Frequent but Lost
+Ross Baird,34,40,12598.0,4,5,5,455,Loyal Customers
+Ross DeVincentis,124,37,8731.0,2,5,2,252,Frequent but Lost
+Roy Collins,222,26,5521.0,1,1,1,111,At Risk
+Roy Französisch,1,37,12696.0,5,5,5,555,Loyal Customers
+Roy Phan,62,33,11469.0,3,3,4,334,Potential Loyalist
+Roy Skaria,1,28,8121.0,5,2,2,522,Others
+Ruben Ausman,70,31,11149.0,2,3,4,234,Others
+Ruben Dartt,97,39,12314.0,2,5,5,255,Frequent but Lost
+Russell Applegate,35,29,11685.0,3,2,4,324,Others
+Russell D'Ascenzo,39,33,8588.0,3,3,2,332,Potential Loyalist
+Ryan Akin,31,32,8165.0,4,3,2,432,Potential Loyalist
+Ryan Crowe,4,27,8531.0,5,1,2,512,Others
+Sally Hughsby,96,37,12005.0,2,5,4,254,Frequent but Lost
+Sally Knutson,188,26,8423.0,1,1,2,112,At Risk
+Sally Matthias,188,30,5530.0,1,2,1,121,At Risk
+Sam Craven,39,38,11056.0,3,5,4,354,Potential Loyalist
+Sam Zeldin,65,41,12038.0,3,5,5,355,Potential Loyalist
+Sample Company A,9,37,13118.0,4,5,5,455,Loyal Customers
+Sandra Flanagan,277,29,9517.0,1,2,3,123,At Risk
+Sandra Glassco,398,23,9272.0,1,1,3,113,At Risk
+Sanjit Chand,156,35,10576.0,1,4,4,144,Frequent but Lost
+Sanjit Engle,130,39,14130.0,1,5,5,155,Frequent but Lost
+Sanjit Jacobs,5,39,8349.0,5,5,2,552,Loyal Customers
+Saphhira Shifley,37,39,11414.0,3,5,4,354,Potential Loyalist
+Sara Luxemburg,34,46,12326.0,4,5,5,455,Loyal Customers
+Sarah Bern,72,20,10439.0,2,1,4,214,At Risk
+Sarah Brown,42,38,12598.0,3,5,5,355,Potential Loyalist
+Sarah Foster,5,36,9186.0,5,4,3,543,Loyal Customers
+Sarah Jordon,35,41,10343.0,3,5,3,353,Potential Loyalist
+Scot Coram,216,28,9255.0,1,2,3,123,At Risk
+Scot Wooten,33,30,10061.0,4,2,3,423,Others
+Scott Cohen,5,33,9711.0,5,3,3,533,Potential Loyalist
+Scott Williamson,2,38,12345.0,5,5,5,555,Loyal Customers
+Sean Braxton,65,27,7849.0,3,1,2,312,Others
+Sean Christensen,37,33,8096.0,3,3,2,332,Potential Loyalist
+Sean Miller,62,28,5643.0,3,2,1,321,Others
+Sean O'Donnell,65,31,11187.0,3,3,4,334,Potential Loyalist
+Sean Wendt,68,30,4913.0,2,2,1,221,At Risk
+Seth Vernon,158,36,14904.0,1,4,5,145,Frequent but Lost
+Shahid Collister,40,41,11615.0,3,5,4,354,Potential Loyalist
+Shahid Hopkins,34,37,11786.0,4,5,4,454,Loyal Customers
+Shahid Shariari,4,37,8934.0,5,5,2,552,Loyal Customers
+Sharelle Roach,93,24,8601.0,2,1,2,212,At Risk
+Shaun Chance,32,29,7144.0,4,2,1,421,Others
+Shaun Weien,65,31,6027.0,3,3,1,331,Potential Loyalist
+Sheri Gordon,40,31,8203.0,3,3,2,332,Potential Loyalist
+Shirley Daniels,4,40,11659.0,5,5,4,554,Loyal Customers
+Shirley Jackson,97,29,7844.0,2,2,2,222,At Risk
+Shirley Schmidt,407,22,5213.0,1,1,1,111,At Risk
+Shui Tom,37,38,7929.0,3,5,2,352,Potential Loyalist
+Sibella Parks,67,24,5935.0,2,1,1,211,At Risk
+Skye Norling,34,31,9316.0,4,3,3,433,Potential Loyalist
+Sonia Cooley,10,35,8602.0,4,4,2,442,Loyal Customers
+Sonia Sunley,249,29,9454.0,1,2,3,123,At Risk
+Speros Goranitis,8,38,8291.0,4,5,2,452,Loyal Customers
+Stefania Perrino,65,36,8655.0,3,4,2,342,Potential Loyalist
+Stefanie Holloman,95,29,10007.0,2,2,3,223,At Risk
+Stephanie Phelps,6,30,5075.0,4,2,1,421,Others
+Stephanie Ulpright,31,29,9199.0,4,2,3,423,Others
+Steve Carroll,62,35,12455.0,3,4,5,345,Potential Loyalist
+Steve Chapman,35,39,13169.0,3,5,5,355,Potential Loyalist
+Steve Nguyen,164,28,9043.0,1,2,2,122,At Risk
+Steven Cartwright,127,37,11707.0,1,5,4,154,Frequent but Lost
+Steven Roelle,62,37,10621.0,3,5,4,354,Potential Loyalist
+Steven Ward,2,38,15984.0,5,5,5,555,Loyal Customers
+Stewart Carmichael,134,39,15452.0,1,5,5,155,Frequent but Lost
+Stewart Visinsky,62,34,11174.0,3,4,4,344,Potential Loyalist
+Stuart Calhoun,7,26,3583.0,4,1,1,411,Others
+Stuart Van,10,33,10550.0,4,3,4,434,Potential Loyalist
+Sue Ann Reed,2,40,9967.0,5,5,3,553,Loyal Customers
+Sung Chung,8,28,7931.0,4,2,2,422,Others
+Sung Pak,98,28,6189.0,2,2,1,221,At Risk
+Sung Shariari,255,25,5331.0,1,1,1,111,At Risk
+Susan Gilcrest,185,28,9345.0,1,2,3,123,At Risk
+Susan MacKendrick,369,22,7225.0,1,1,1,111,At Risk
+Susan Pistek,282,32,10528.0,1,3,4,134,Others
+Susan Vittorini,67,31,12050.0,2,3,5,235,Others
+Suzanne McNair,184,38,10001.0,1,5,3,153,Frequent but Lost
+Sylvia Foulston,5,23,5359.0,5,1,1,511,Others
+Tamara Chand,35,36,10548.0,3,4,4,344,Potential Loyalist
+Tamara Dahlen,2,28,5000.0,5,2,1,521,Others
+Tamara Manning,249,30,7347.0,1,2,1,121,At Risk
+Tamara Willingham,1,35,5938.0,5,4,1,541,Loyal Customers
+Tanja Norvell,8,31,7268.0,4,3,1,431,Potential Loyalist
+Ted Butterfield,72,32,10019.0,2,3,3,233,Others
+Ted Trevino,33,33,10547.0,4,3,4,434,Potential Loyalist
+Thais Sissman,2,27,6787.0,5,1,1,511,Others
+Thea Hendricks,36,31,11671.0,3,3,4,334,Potential Loyalist
+Thea Hudgings,72,31,11192.0,2,3,4,234,Others
+Theone Pippenger,62,43,17416.0,3,5,5,355,Potential Loyalist
+Theresa Coyne,8,35,13887.0,4,4,5,445,Loyal Customers
+Theresa Swint,250,27,6534.0,1,1,1,111,At Risk
+Thomas Boland,2,31,11211.0,5,3,4,534,Potential Loyalist
+Thomas Brumley,2,21,8178.0,5,1,2,512,Others
+Thomas Seio,215,35,8486.0,1,4,2,142,Frequent but Lost
+Thomas Thornton,10,31,9777.0,4,3,3,433,Potential Loyalist
+Tiffany House,98,36,8477.0,2,4,2,242,Frequent but Lost
+Tim Brockman,3,43,12180.0,5,5,5,555,Loyal Customers
+Tim Taslimi,34,29,6959.0,4,2,1,421,Others
+Toby Braunhardt,73,35,10412.0,2,4,4,244,Frequent but Lost
+Toby Carlisle,5,34,12016.0,5,4,5,545,Loyal Customers
+Toby Gnade,130,35,11004.0,1,4,4,144,Frequent but Lost
+Toby Ritter,164,26,9778.0,1,1,3,113,At Risk
+Toby Swindell,5,36,12862.0,5,4,5,545,Loyal Customers
+Todd Boyes,9,28,7155.0,4,2,1,421,Others
+Todd Sumrall,6,37,13667.0,4,5,5,455,Loyal Customers
+Tom Ashbrook,194,30,12268.0,1,2,5,125,At Risk
+Tom Boeckenhauer,7,35,13345.0,4,4,5,445,Loyal Customers
+Tom Prescott,72,26,8458.0,2,1,2,212,At Risk
+Tom Stivers,1,29,9486.0,5,2,3,523,Others
+Tom Zandusky,4,35,12855.0,5,4,5,545,Loyal Customers
+Tonja Turnell,188,40,11978.0,1,5,4,154,Frequent but Lost
+Tony Chapman,63,38,9126.0,3,5,2,352,Potential Loyalist
+Tony Molinari,8,35,11213.0,4,4,4,444,Loyal Customers
+Tony Sayre,94,31,10420.0,2,3,4,234,Others
+Tracy Blumstein,3,45,14888.0,5,5,5,555,Loyal Customers
+Tracy Collins,31,34,9811.0,4,4,3,443,Loyal Customers
+Tracy Hopkins,338,31,9607.0,1,3,3,133,Others
+Tracy Poddar,127,35,10849.0,1,4,4,144,Frequent but Lost
+Tracy Zic,63,24,6412.0,3,1,1,311,Others
+Troy Blackwell,2,30,7943.0,5,2,2,522,Others
+Troy Staebel,31,35,14061.0,4,4,5,445,Loyal Customers
+Trudy Brown,2,36,11758.0,5,4,4,544,Loyal Customers
+Trudy Glocke,126,42,9812.0,2,5,3,253,Frequent but Lost
+Trudy Schmidt,7,30,7976.0,4,2,2,422,Others
+Valerie Dominguez,187,30,11391.0,1,2,4,124,At Risk
+Valerie Mitchum,155,38,8198.0,1,5,2,152,Frequent but Lost
+Valerie Takahito,32,32,13231.0,4,3,5,435,Potential Loyalist
+Vicky Freymann,40,28,5549.0,3,2,1,321,Others
+Victor Preis,185,33,9149.0,1,3,3,133,Others
+Victoria Brennan,31,25,9630.0,4,1,3,413,Others
+Victoria Pisteka,99,31,11261.0,2,3,4,234,Others
+Victoria Wilson,11,35,10838.0,4,4,4,444,Loyal Customers
+Vivek Gonzalez,4,31,8613.0,5,3,2,532,Potential Loyalist
+Vivek Grady,161,27,10181.0,1,1,3,113,At Risk
+Vivek Sundaresam,69,22,6396.0,2,1,1,211,At Risk
+Vivian Mathis,34,23,3891.0,4,1,1,411,Others
+William Brown,2,40,14763.0,5,5,5,555,Loyal Customers
+Xylona Preis,64,30,7013.0,3,2,1,321,Others
+Yana Sorensen,8,32,9346.0,4,3,3,433,Potential Loyalist
+Yoseph Carroll,284,31,7754.0,1,3,2,132,Others
+Zuschuss Carroll,4,38,10615.0,5,5,4,554,Loyal Customers
+Zuschuss Donatelli,7,29,10303.0,4,2,3,423,Others
