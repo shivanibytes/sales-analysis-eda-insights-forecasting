@@ -1,232 +1,164 @@
-# 🛒 **Sales Analysis (EDA + Insights + Forecasting)**
+# 📊 Sales Analysis (EDA + RFM + Forecasting & Executive Insights)
 
-### 📊 *End-to-End Data Analysis Project using Python*
-
-![Python](https://img.shields.io/badge/Python-3.9-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
-![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Plots-yellow)
-![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-purple)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-red)
+A complete **end-to-end Retail Sales Analytics Project** built using Python.
+This project covers **data cleaning, EDA, KPI analysis, customer segmentation (RFM), time-series forecasting, and dashboard generation** — everything required to showcase strong Data Analyst skills.
 
 ---
 
-## 📘 **Project Overview**
+## 🚀 Project Overview
 
-This project performs an end-to-end **Sales Analysis** using a real-world dataset (Superstore-like, 51K+ rows).
-The goal is to **explore sales patterns, customer behavior, product performance, profitability, and future sales forecasting**.
-
-This project demonstrates strong skills in:
-
-* Python (Pandas, NumPy)
-* Data Cleaning & Preprocessing
-* Exploratory Data Analysis (EDA)
-* Business Insights & Visualization
-* Time Series Forecasting
-* Dashboard Image Generation
-* Professional Notebook Documentation
+This project analyzes **SuperStore retail data**, discovers insights, segments customers, and builds a sales forecasting model.
+It demonstrates real-world analytics steps used in retail decision-making.
 
 ---
 
-## 📁 **Repository Structure**
+## ✅ **Project Workflow**
 
-```
-📦 Sales-Analysis-Project
-│
-├── Notebook_01_Data_Loading_Cleaning.ipynb
-├── Notebook_02_EDA_Exploration.ipynb
-├── Notebook_03_Business_Insights.ipynb
-├── Notebook_04_Forecasting_TimeSeries.ipynb
-├── Notebook_05_Dashboard_Key_Insights.ipynb
-│
-├── /images
-│   ├── dashboard_chart_1.png
-│   ├── dashboard_chart_2.png
-│   ├── dashboard_chart_3.png
-│   ├── ...
-│
-└── README.md
-```
+### **1️⃣ Data Cleaning & Preparation**
+
+* Removed duplicates & missing values
+* Fixed data types
+* Handled outliers
+* Standardized date formats
+* Feature engineering (Month, Year, Quarter, etc.)
+
+📁 Notebook: `01 Data Cleaning & Overview.ipynb`
 
 ---
 
-## 🔍 **Notebook Summary**
+### **2️⃣ Exploratory Data Analysis (EDA) & KPI Insights**
 
-### **📘 Notebook 01 – Data Loading & Cleaning**
+* Sales trend analysis
+* Profit & loss evaluation
+* Category-wise performance
+* Region & segment analysis
+* KPI metrics: AOV, Total Sales, Repeat Rate, Profit Margins
 
-* Load dataset (51,290 rows)
-* Fix date formats
-* Handle missing values
-* Remove duplicates
-* Data type corrections
-* Basic checks (head, shape, describe)
-
----
-
-### **📘 Notebook 02 – Exploratory Data Analysis (EDA)**
-
-* Sales trend over time
-* Profit distribution
-* Correlation heatmaps
-* Category & subcategory performance
-* Shipping mode distribution
-* Regional patterns
+📁 Notebook: `02 – EDA & KPI Analysis.ipynb`
 
 ---
 
-### **📘 Notebook 03 – Business Insights**
+### **3️⃣ Customer Segmentation (RFM Model)**
 
-* Top 10 selling products**
-* Top customers & revenue**
-* Sales vs Profit by category & region**
-* Segment-level profitability**
-* High-loss products & discount analysis**
+RFM = **Recency, Frequency, Monetary**
 
----
+* Scoring customers based on buying behavior
+* Segments created:
 
-### **📘 Notebook 04 – Forecasting & Time Series**
+  * 🏆 Champions
+  * ❤️ Loyal Customers
+  * 🔁 Potential Loyalists
+  * ⚠ At-Risk Customers
+  * ❌ Lost Customers
+* Actionable marketing recommendations
 
-* Monthly sales aggregation
-* Trend + Seasonality
-* ARIMA-based forecasting
-* Predict next 6 months revenue**
-* Confidence intervals
+📁 Notebook: `03 – Customer Segmentation & RFM Analysis.ipynb`
 
 ---
 
-### **📘 Notebook 05 – Dashboard + Export**
+### **4️⃣ Time Series Forecasting**
 
-* All charts combined
-* Automatic image saving using Matplotlib
-* Exported output to `/images` folder
-* Final business insight summary
+* Monthly sales forecasting
+* Built forecasting using:
 
----
+  * Moving average
+  * ETS / ARIMA-style model
+  * Trend & seasonality detection
+* Forecast graph included
 
-## 📈 **Key Insights (Highlights)**
-
-✔ **Technology** category generates highest revenue
-✔ **Office Supplies** contributes high volume but lower profit
-✔ West & East regions outperform others
-✔ Discounts significantly reduce profit margin
-✔ Few products cause **negative profit** despite high sales
-✔ Top 20% customers contribute 65–70% revenue
-✔ Forecast predicts steady sales growth for next 6 months
+📁 Notebook: `04 – Time Series Analysis & Forecasting.ipynb`
 
 ---
 
-## 🖼️ **Dashboard Preview**
+### **5️⃣ Executive Dashboard & Insights**
 
-(Add images after pushing code)
+* Sales overview dashboard
+* Category & region breakdown
+* Profitability insights
+* Customer behavior summary
+* Forecast summary
+* 6 charts exported as PNG
 
-```
-![Dashboard Overview](images/dashboard_chart_1.png)
-![Category Analysis](images/dashboard_chart_2.png)
-![Customer Insights](images/dashboard_chart_3.png)
-...
-```
+📁 Notebook:
+`05 – Dashboard & Executive Insights.ipynb`
 
----
+📁 Dashboard Images:
 
-## 🛠️ **Tech Stack**
-
-* Python
-* Pandas, NumPy
-* Matplotlib, Seaborn
-* Jupyter Notebook
-
-## 🧠 Skills Demonstrated
-
-* Data cleaning & preprocessing
-* Exploratory data analysis
-* Business insight generation
-* Time series forecasting
-* Data visualization
-* Writing modular, professional notebooks
-
-
-
+* `dashboard_chart_1.png`
+* `dashboard_chart_2.png`
+* `dashboard_chart_3.png`
+* `dashboard_chart_4.png`
+* `dashboard_chart_5.png`
+* `dashboard_chart_6.png`
 
 ---
 
-## 🚀 **How to Run**
+## 📁 **Data Used**
 
-```bash
-# Clone repository
-git clone https://github.com/<your-username>/sales-analysis.git
+* `SuperStoreOrders`
+* `UpdatedSuperStoreOrders`
+* `rfmSuperStoreOrders`
+* `sales_forecast`
 
-# Change directory
-cd sales-analysis
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run notebooks
-jupyter notebook
-```
-
-**Recommended:** Python 3.8+
+These are sample retail datasets used for analysis and forecasting.
 
 ---
 
-## 🧠 **Business Impact of This Project**
+## 🛠 **Tech Stack**
 
-This analysis can help companies:
+* **Python**
 
-* Identify most profitable categories & regions
-* Detect loss-making products
-* Understand customer spending behavior
-* Optimize discounts to increase profitability
-* Predict future sales for planning
-* Improve marketing & inventory strategies
-
----
-
-## 👤 **About the Developer**
-
-**Shivani Mule **
-Python Developer | Automation & Data Analysis
-
-* Python, Pandas, NumPy, Selenium
-* Web scraping & PDF extraction
-* Data automation & bots
-* SQL, Regex
-* Data visualization
-
-**This project demonstrates practical analytics + Python skills suitable for Data Analyst / Python Automation roles.**
+  * Pandas
+  * NumPy
+  * Matplotlib
+  * Seaborn
+  * Statsmodels
+* **Jupyter Notebook**
+* **Excel / CSV Data**
+* **Git & GitHub**
 
 ---
 
-## ⭐ **If you like this project, give it a star!**
+## 🎯 Key Insights Delivered
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* Month-over-month sales trends
+* High-profit & low-profit categories
+* Customer retention & churn behavior
+* Forecasted sales for upcoming months
+* Actionable recommendations for business growth
 
 ---
 
-## 📬 Contact
+## 📌 How to Run This Project
 
-If you'd like help with automation, dashboards, or analytics work:
+1. Clone the repository:
 
-**GitHub:** github.com/shivanibytes
-**LinkedIn:** www.linkedin.com/in/shivmule
+   ```bash
+   git clone https://github.com/shivanibytes/sales-analysis-eda-insights-forecasting.git
+   ```
+2. Install requirements:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Open Jupyter Notebook:
+
+   ```bash
+   jupyter notebook
+   ```
+4. Run notebooks in order (01 → 05)
 
 ---
 
-## ⭐ If you find this project helpful
+## 👩‍💻 Developer
 
-Please consider giving it a **star** ⭐ on GitHub!
+**Shivani Balaji Mule**
+Python Automation Engineer | Data Analyst
+
+GitHub: [https://github.com/shivanibytes](https://github.com/shivanibytes)
+LinkedIn: www.linkedin.com/in/shivmule
+---
+
+## ⭐ If you like this project…
+
+Please give it a **star ★** on GitHub — it helps a lot!
